@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" fill="none">
+  <rect width="800" height="800" fill="#0D0C0A" />
+  <rect x="48" y="48" width="704" height="704" stroke="#C9A84C" stroke-opacity="0.3" stroke-width="1" />
+  <circle cx="400" cy="360" r="130" stroke="#C9A84C" stroke-opacity="0.35" stroke-width="1.2" />
+  <path d="M360 400V330C360 318 370 310 380 310C390 310 400 318 400 330V385M400 385V315C400 303 410 295 420 295C430 295 440 303 440 315V415C440 445 418 465 390 465C368 465 352 450 345 428" stroke="#E6C76A" stroke-width="1.6" stroke-linecap="round" />
+  <text x="400" y="575" text-anchor="middle" fill="#C9A84C" font-family="Georgia, serif" font-size="24" letter-spacing="5">MANUCURE &amp; NAIL ART</text>
+  <text x="400" y="612" text-anchor="middle" fill="#9A9A9A" font-family="sans-serif" font-size="12" letter-spacing="4">PHOTO RÉALISATION ONGLERIE</text>
+</svg>

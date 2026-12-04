@@ -1,0 +1,129 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --font-serif: "Cormorant Garamond", Georgia, serif;
+  --font-display: "Montserrat", system-ui, sans-serif;
+  --font-sans: "Inter", system-ui, sans-serif;
+  --bg-primary: #080808;
+  --bg-surface: #0f0f0f;
+  --bg-elevated: #141414;
+  --gold: #c9a84c;
+  --gold-light: #e6c76a;
+  --gold-border: rgba(201, 168, 76, 0.18);
+  --text-primary: #f5f1e8;
+  --text-secondary: #9a9a9a;
+  --ease-luxury: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+html {
+  background-color: #080808;
+  color: #f5f1e8;
+  scroll-behavior: auto;
+  overflow-x: clip;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  background-color: #080808;
+  color: #f5f1e8;
+  font-family: var(--font-sans), system-ui, sans-serif;
+  overflow-x: clip;
+  -webkit-tap-highlight-color: rgba(201, 168, 76, 0.2);
+}
+
+::selection {
+  background-color: rgba(201, 168, 76, 0.28);
+  color: #f5f1e8;
+}
+
+/* Scrollbar discrète luxe */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #080808;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(201, 168, 76, 0.35);
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #c9a84c;
+}
+
+@layer utilities {
+  .text-gold-gradient {
+    background: linear-gradient(120deg, #b89236 0%, #e6c76a 45%, #c9a84c 70%, #f5e2a8 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+
+  .text-gold-shimmer {
+    background: linear-gradient(
+      110deg,
+      #c9a84c 0%,
+      #c9a84c 38%,
+      #fff0be 50%,
+      #c9a84c 62%,
+      #c9a84c 100%
+    );
+    background-size: 200% 100%;
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    animation: shimmer 6s ease-in-out infinite;
+  }
+
+  .bg-gold-gradient {
+    background: linear-gradient(135deg, #c9a84c 0%, #e6c76a 100%);
+  }
+
+  .border-gold-hairline {
+    border-color: rgba(201, 168, 76, 0.18);
+  }
+
+  /* Soulignement animé gauche -> droite puis retrait droite */
+  .link-gold-underline {
+    position: relative;
+    display: inline-block;
+  }
+  .link-gold-underline::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -2px;
+    width: 100%;
+    height: 1px;
+    background: linear-gradient(90deg, #c9a84c, #e6c76a);
+    transform: scaleX(0);
+    transform-origin: right;
+    transition: transform 0.45s var(--ease-luxury);
+  }
+  .link-gold-underline:hover::after {
+    transform: scaleX(1);
+    transform-origin: left;
+  }
+
+  .label-editorial {
+    font-family: var(--font-display), sans-serif;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.3em;
+  }
+}
+
+/* Accessibilité : focus clavier doré visible */
+:focus-visible {
+  outline: 2px solid #e6c76a;
+  outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .text-gold-shimmer {
+    animation: none;
+  }
+}

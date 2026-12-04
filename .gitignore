@@ -1,0 +1,16 @@
+node_modules
+.next
+.vercel
+out
+.env
+.env.local
+.DS_Store
+*.tsbuildinfo
+next-env.d.ts
+
+# Dossiers sources bruts (déjà copiés dans public/images/)
+Directeur Général/
+Sekid à Dapaong/
+Eli/
+aperçu du salon/
+

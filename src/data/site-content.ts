@@ -1,0 +1,248 @@
+export interface SalonConfig {
+  name: string;
+  tagline: string;
+  city: string;
+  country: string;
+  address: string;
+  phoneDisplay: string;
+  whatsappNumber: string;
+  email: string;
+  instagramUrl: string;
+  tiktokUrl: string;
+  facebookUrl: string;
+  mapsEmbedQuery: string;
+  mapsDirectionsUrl: string;
+  openingHours: {
+    days: string;
+    hours: string;
+    isOpen: boolean;
+  }[];
+  rating: {
+    score: string;
+    count: number;
+  };
+}
+
+export const SALON_CONFIG: SalonConfig = {
+  name: "Signature Beauty",
+  tagline: "L'élégance, signée à Dapaong.",
+  city: "Dapaong",
+  country: "Togo",
+  address: "Quartier Nassablé, Avenue principale — Dapaong, Togo",
+  phoneDisplay: "+228 70 30 49 84",
+  whatsappNumber: process.env.NEXT_PUBLIC_WHATSAPP_NUMBER || "22870304984",
+  email: "contact@signaturebeauty.tg",
+  instagramUrl: "https://instagram.com",
+  tiktokUrl: "https://tiktok.com",
+  facebookUrl: "https://facebook.com",
+  mapsEmbedQuery: "Dapaong,Togo",
+  mapsDirectionsUrl: "https://www.google.com/maps/search/?api=1&query=Dapaong+Togo",
+  openingHours: [
+    { days: "Mardi – Samedi", hours: "08h30 – 20h00", isOpen: true },
+    { days: "Dimanche", hours: "11h00 – 18h00", isOpen: true },
+    { days: "Lundi", hours: "Fermé (Entretien & stérilisation)", isOpen: false },
+  ],
+  rating: {
+    score: "4.9",
+    count: 148,
+  },
+};
+
+export const BRAND_STORY = {
+  eyebrow: "NOTRE HISTOIRE",
+  title: "Un refuge de maîtrise et de sérénité au cœur de Dapaong.",
+  quote:
+    "« Signature Beauty est né d'un constat simple : à Dapaong, les hommes, les femmes et les enfants méritaient un espace de beauté vraiment professionnel. Un lieu propre, sérieux, où chaque prestation — coiffure, manucure, pédicure — serait soignée du début à la fin. »",
+  secondaryParagraph:
+    "Que vous veniez préparer un événement, entretenir votre coupe habituelle ou offrir un moment d'attention à un proche depuis la diaspora, nous accueillons chaque client avec la même exigence d'hygiène, de ponctualité et de précision.",
+  values: [
+    {
+      title: "Propreté",
+      description: "Outils stérilisés entre chaque client, linge frais et postes impeccables.",
+    },
+    {
+      title: "Sérieux",
+      description: "Créneaux respectés, écoute attentive et conseils adaptés à votre texture.",
+    },
+    {
+      title: "Soin du début à la fin",
+      description: "Produits sélectionnés, gestes doux et finitions vérifiées sous tous les angles.",
+    },
+  ],
+  stats: [
+    { value: 1200, suffix: "+", label: "Clients satisfaits" },
+    { value: 6, suffix: " ans", label: "D'expérience" },
+    { value: 4800, suffix: "+", label: "Prestations soignées" },
+    { value: 4.9, suffix: "/5", label: "Note moyenne", decimals: 1 },
+  ],
+};
+
+export const NAV_LINKS = [
+  { label: "Accueil", href: "#accueil" },
+  { label: "Services", href: "#services" },
+  { label: "Tarifs", href: "#tarifs" },
+  { label: "Galerie", href: "#galerie" },
+  { label: "À propos", href: "#a-propos" },
+  { label: "Avis", href: "#avis" },
+  { label: "Contact", href: "#contact" },
+];
+
+export const SAVOIR_FAIRE_STEPS = [
+  {
+    step: "01",
+    label: "ACCUEIL",
+    title: "L'écoute & le diagnostic",
+    description:
+      "Un accueil calme et personnalisé dès votre arrivée. Nous analysons votre cheveu, votre peau ou vos ongles avant de toucher aux outils.",
+    image: "/images/savoir-accueil.svg",
+  },
+  {
+    step: "02",
+    label: "SOIN",
+    title: "Le geste maîtrisé",
+    description:
+      "Hygiène rigoureuse, matériel désinfecté et protocoles adaptés aux hommes, aux femmes comme aux enfants, sans précipitation.",
+    image: "/images/savoir-soin.svg",
+  },
+  {
+    step: "03",
+    label: "FINITION",
+    title: "L'attention au détail",
+    description:
+      "Contours millimétrés, brillance naturelle, cuticules nettes : chaque finition est contrôlée avec exigence.",
+    image: "/images/savoir-finition.svg",
+  },
+  {
+    step: "04",
+    label: "RÉSULTAT",
+    title: "L'allure signature",
+    description:
+      "Vous repartez détendu(e), confiant(e) et prêt(e) — avec les conseils simples pour prolonger l'éclat chez vous.",
+    image: "/images/savoir-resultat.jpg",
+  },
+];
+
+export interface TeamMember {
+  id: string;
+  name: string;
+  role: string;
+  specialty: string;
+  experience: string;
+  image: string;
+  imagePosition?: string;
+  bookable?: boolean;
+  bookingLabel?: string;
+}
+
+export const TEAM_MEMBERS: TeamMember[] = [
+  {
+    id: "lamboni-gael",
+    name: "LAMBONI Gaël",
+    role: "Directeur Général",
+    specialty: "Fondateur — Direction, accueil d'exception et exigence qualité au salon",
+    experience: "Direction",
+    image: "/images/team-lamboni-gael.jpeg",
+    imagePosition: "object-[50%_15%]",
+    bookable: false,
+  },
+  {
+    id: "sekid",
+    name: "Sekid à Dapaong",
+    role: "Premier Coiffeur & Barbier",
+    specialty: "Dégradés précis, contours rasoir, locks & barbe sculptée",
+    experience: "Coiffeur principal",
+    image: "/images/team-sekid.jpeg",
+    imagePosition: "object-[50%_20%]",
+    bookable: true,
+    bookingLabel: "Réserver avec Sekid à Dapaong",
+  },
+  {
+    id: "eli",
+    name: "Eli",
+    role: "Deuxième Coiffeur & Barbier",
+    specialty: "Coupes homme & enfant, dégradés progressifs et finitions nettes",
+    experience: "Coiffeur expert",
+    image: "/images/team-eli.jpeg",
+    imagePosition: "object-[50%_35%]",
+    bookable: true,
+    bookingLabel: "Réserver avec Eli",
+  },
+  {
+    id: "amina",
+    name: "Amina Kombaté",
+    role: "Directrice Artistique Coiffure",
+    specialty: "Brushing, lissage brésilien, soins capillaires & extensions",
+    experience: "6 ans d'expérience",
+    image: "/images/team-amina.svg",
+  },
+  {
+    id: "nadia",
+    name: "Nadia Ouro",
+    role: "Experte Onglerie & Visage",
+    specialty: "Pose gel, nail art minimaliste, pédicure spa & éclat du teint",
+    experience: "5 ans d'expérience",
+    image: "/images/team-nadia.svg",
+  },
+];
+
+export interface GalleryItem {
+  id: string;
+  title: string;
+  category: "Coiffure Homme" | "Coiffure Femme" | "Manucure & Pédicure" | "Soin du Visage";
+  image: string;
+  aspect: "portrait" | "square" | "tall";
+}
+
+export const GALLERY_ITEMS: GalleryItem[] = [
+  {
+    id: "g1",
+    title: "Dégradé fondu & contours précis",
+    category: "Coiffure Homme",
+    image: "/images/gallery-homme.jpg",
+    aspect: "portrait",
+  },
+  {
+    id: "g2",
+    title: "Brushing soyeux & reflets chauds",
+    category: "Coiffure Femme",
+    image: "/images/savoir-resultat.jpg",
+    aspect: "tall",
+  },
+  {
+    id: "g3",
+    title: "Manucure gel & feuille d'or",
+    category: "Manucure & Pédicure",
+    image: "/images/gallery-manucure.svg",
+    aspect: "square",
+  },
+  {
+    id: "g4",
+    title: "Soin purifiant & éclat du visage",
+    category: "Soin du Visage",
+    image: "/images/gallery-visage.svg",
+    aspect: "portrait",
+  },
+  {
+    id: "g5",
+    title: "Atmosphère du salon à Dapaong",
+    category: "Coiffure Femme",
+    image: "/images/about-salon.jpg",
+    aspect: "square",
+  },
+  {
+    id: "g6",
+    title: "Rituel pédicure relaxant",
+    category: "Manucure & Pédicure",
+    image: "/images/savoir-soin.svg",
+    aspect: "portrait",
+  },
+];
+
+export const BEFORE_AFTER_COMPARISON = {
+  title: "Métamorphose capillaire & finition studio",
+  subtitle: "Glissez le curseur pour comparer l'état initial et le résultat Signature Beauty.",
+  beforeImage: "/images/before-hair.jpg",
+  afterImage: "/images/savoir-resultat.jpg",
+  beforeLabel: "Avant",
+  afterLabel: "Après soin Signature",
+};
