@@ -152,11 +152,12 @@ export function AboutSection() {
                 className="relative aspect-[4/5] w-full overflow-hidden border border-gold/20 bg-obsidian-surface"
               >
                 <Image
-                  src="/images/about-salon.jpg"
-                  alt="Outils de coiffure dorés et flacons de soin chez Signature Beauty Dapaong"
+                  src="/images/about-salon.png"
+                  alt="Intérieur noir et or du salon Signature Beauty à Dapaong"
                   fill
-                  sizes="(max-width: 1024px) 100vw, 42vw"
-                  className="object-cover"
+                  quality={100}
+                  sizes="(max-width: 1024px) 100vw, 45vw"
+                  className="object-cover object-center"
                 />
                 <div
                   aria-hidden="true"
