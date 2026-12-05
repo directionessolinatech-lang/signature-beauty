@@ -94,7 +94,7 @@ export const SAVOIR_FAIRE_STEPS = [
     title: "L'écoute & le diagnostic",
     description:
       "Un accueil calme et personnalisé dès votre arrivée. Nous analysons votre cheveu, votre peau ou vos ongles avant de toucher aux outils.",
-    image: "/images/savoir-accueil.svg",
+    image: "/images/salon/salon-espace.jpg",
   },
   {
     step: "02",
@@ -102,7 +102,7 @@ export const SAVOIR_FAIRE_STEPS = [
     title: "Le geste maîtrisé",
     description:
       "Hygiène rigoureuse, matériel désinfecté et protocoles adaptés aux hommes, aux femmes comme aux enfants, sans précipitation.",
-    image: "/images/savoir-soin.svg",
+    image: "/images/salon/salon-coiffure.jpg",
   },
   {
     step: "03",
@@ -110,7 +110,7 @@ export const SAVOIR_FAIRE_STEPS = [
     title: "L'attention au détail",
     description:
       "Contours millimétrés, brillance naturelle, cuticules nettes : chaque finition est contrôlée avec exigence.",
-    image: "/images/savoir-finition.svg",
+    image: "/images/salon/salon-onglerie.jpg",
   },
   {
     step: "04",
@@ -118,7 +118,7 @@ export const SAVOIR_FAIRE_STEPS = [
     title: "L'allure signature",
     description:
       "Vous repartez détendu(e), confiant(e) et prêt(e) — avec les conseils simples pour prolonger l'éclat chez vous.",
-    image: "/images/savoir-resultat.jpg",
+    image: "/images/salon/salon-studio-live.jpg",
   },
 ];
 
@@ -210,30 +210,37 @@ export const GALLERY_ITEMS: GalleryItem[] = [
   },
   {
     id: "g3",
-    title: "Manucure gel & feuille d'or",
+    title: "Espace manucure & pédicure spa",
     category: "Manucure & Pédicure",
-    image: "/images/gallery-manucure.svg",
-    aspect: "square",
+    image: "/images/salon/salon-onglerie.jpg",
+    aspect: "portrait",
   },
   {
     id: "g4",
-    title: "Soin purifiant & éclat du visage",
-    category: "Soin du Visage",
-    image: "/images/gallery-visage.svg",
+    title: "Postes de coiffure & miroirs signature",
+    category: "Coiffure Homme",
+    image: "/images/salon/salon-coiffure.jpg",
     aspect: "portrait",
   },
   {
     id: "g5",
     title: "Atmosphère du salon à Dapaong",
     category: "Coiffure Femme",
-    image: "/images/about-salon.jpg",
+    image: "/images/salon/salon-espace.jpg",
     aspect: "square",
   },
   {
     id: "g6",
-    title: "Rituel pédicure relaxant",
-    category: "Manucure & Pédicure",
-    image: "/images/savoir-soin.svg",
+    title: "Studio coiffure & tresses en action",
+    category: "Coiffure Femme",
+    image: "/images/salon/salon-studio-live.jpg",
+    aspect: "portrait",
+  },
+  {
+    id: "g7",
+    title: "Soin purifiant & éclat du visage",
+    category: "Soin du Visage",
+    image: "/images/gallery-visage.svg",
     aspect: "portrait",
   },
 ];
