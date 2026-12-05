@@ -92,20 +92,25 @@ export function ContactSection() {
           <div className="lg:col-span-7">
             <div className="relative h-[280px] w-full overflow-hidden border border-gold/25 bg-obsidian sm:h-[380px] lg:h-[460px]">
               <iframe
-                title="Localisation de Signature Beauty à Dapaong Pneu, en face du Lycée Nassablé 2"
+                title="Localisation exacte de Signature Beauty à Dapaong Pneu (Lavagerie), en face du Lycée Nassablé 2"
                 loading="lazy"
-                src="https://www.openstreetmap.org/export/embed.html?bbox=0.188%2C10.870%2C0.210%2C10.890&layer=mapnik&marker=10.88032%2C0.19885"
+                src="https://www.openstreetmap.org/export/embed.html?bbox=0.194%2C10.875%2C0.206%2C10.887&layer=mapnik&marker=10.881094%2C0.200277"
                 className="h-full w-full border-0 grayscale invert contrast-125 opacity-85"
               />
               <div className="pointer-events-none absolute inset-0 border border-gold/20 shadow-[inset_0_0_50px_rgba(8,8,8,0.65)]" />
-              <div className="absolute bottom-4 left-4 border border-gold/40 bg-obsidian/90 px-4 py-2.5 backdrop-blur-md">
+              <a
+                href={SALON_CONFIG.mapsDirectionsUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="group absolute bottom-4 left-4 border border-gold/40 bg-obsidian/90 px-4 py-2.5 backdrop-blur-md transition-colors hover:border-gold-light"
+              >
                 <p className="font-display text-[10px] font-semibold uppercase tracking-[0.22em] text-gold-light">
-                  SIGNATURE BEAUTY
+                  SIGNATURE BEAUTY · GOOGLE MAPS ↗
                 </p>
                 <p className="text-xs text-ivory/85">
                   Dapaong Pneu (Lavagerie) · Face Lycée Nassablé 2
                 </p>
-              </div>
+              </a>
             </div>
           </div>
         </div>

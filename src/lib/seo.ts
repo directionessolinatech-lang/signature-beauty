@@ -27,6 +27,12 @@ export function getHairSalonJsonLd() {
       "@type": "City",
       name: "Dapaong",
     },
+    geo: {
+      "@type": "GeoCoordinates",
+      latitude: 10.881094,
+      longitude: 0.200277,
+    },
+    hasMap: SALON_CONFIG.mapsDirectionsUrl,
     openingHoursSpecification: [
       {
         "@type": "OpeningHoursSpecification",
