@@ -246,10 +246,10 @@ export const GALLERY_ITEMS: GalleryItem[] = [
 ];
 
 export const BEFORE_AFTER_COMPARISON = {
-  title: "Métamorphose capillaire & finition studio",
-  subtitle: "Glissez le curseur pour comparer l'état initial et le résultat Signature Beauty.",
-  beforeImage: "/images/before-hair.jpg",
-  afterImage: "/images/savoir-resultat.jpg",
+  title: "Coupe, contours & finition studio",
+  subtitle: "Glissez le curseur pour comparer avant et après le passage entre nos mains à Dapaong.",
+  beforeImage: "/images/before-hair.png",
+  afterImage: "/images/after-hair.png",
   beforeLabel: "Avant",
-  afterLabel: "Après soin Signature",
+  afterLabel: "Après coupe Signature",
 };

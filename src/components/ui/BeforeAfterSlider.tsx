@@ -76,15 +76,16 @@ export function BeforeAfterSlider({
           }}
           onPointerUp={() => setDragging(false)}
           onPointerCancel={() => setDragging(false)}
-          className="relative aspect-[4/3] w-full cursor-ew-resize select-none overflow-hidden border border-gold/25 touch-pan-y"
+          className="relative aspect-[3/4] max-h-[620px] w-full cursor-ew-resize select-none overflow-hidden border border-gold/25 touch-pan-y sm:mx-auto sm:max-w-[520px]"
         >
           {/* Image Après (fond complet) */}
           <Image
             src={afterImage}
             alt={afterLabel}
             fill
-            sizes="(max-width: 1024px) 100vw, 60vw"
-            className="pointer-events-none object-cover"
+            quality={100}
+            sizes="(max-width: 1024px) 100vw, 520px"
+            className="pointer-events-none object-cover object-[50%_18%]"
           />
           <span className="pointer-events-none absolute bottom-3 right-3 bg-obsidian/80 px-2.5 py-1 font-display text-[9px] uppercase tracking-[0.18em] text-gold-light backdrop-blur-sm sm:bottom-4 sm:right-4 sm:px-3 sm:text-[10px] sm:tracking-[0.22em]">
             {afterLabel}
@@ -99,8 +100,9 @@ export function BeforeAfterSlider({
               src={beforeImage}
               alt={beforeLabel}
               fill
-              sizes="(max-width: 1024px) 100vw, 60vw"
-              className="object-cover"
+              quality={100}
+              sizes="(max-width: 1024px) 100vw, 520px"
+              className="object-cover object-[50%_18%]"
             />
             <span className="absolute bottom-3 left-3 bg-obsidian/80 px-2.5 py-1 font-display text-[9px] uppercase tracking-[0.18em] text-ivory backdrop-blur-sm sm:bottom-4 sm:left-4 sm:px-3 sm:text-[10px] sm:tracking-[0.22em]">
               {beforeLabel}
