@@ -134,7 +134,8 @@ export interface TeamMember {
   role: string;
   specialty: string;
   experience: string;
-  image: string;
+  image?: string;
+  avatarEmoji?: string;
   imagePosition?: string;
   bookable?: boolean;
   bookingLabel?: string;
@@ -184,12 +185,15 @@ export const TEAM_MEMBERS: TeamMember[] = [
     bookable: false,
   },
   {
-    id: "nadia",
-    name: "Nadia Ouro",
-    role: "Experte Onglerie & Visage",
-    specialty: "Pose gel, nail art minimaliste, pédicure spa & éclat du teint",
-    experience: "5 ans d'expérience",
-    image: "/images/team-nadia.svg",
+    id: "amandine",
+    name: "Amandine",
+    role: "Experte Tresses & Esthétique",
+    specialty:
+      "Tresses soignées, manucure & pédicure spa, et soins du visage sur mesure pour révéler votre éclat naturel.",
+    experience: "Beauté & Soins",
+    avatarEmoji: "💁🏾‍♀️",
+    bookable: true,
+    bookingLabel: "Réserver avec Amandine",
   },
 ];
 
