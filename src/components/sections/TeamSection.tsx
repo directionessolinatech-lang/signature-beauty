@@ -49,6 +49,7 @@ export function TeamSection({ onSelectStaff }: TeamSectionProps) {
                   src={member.image}
                   alt={`${member.name} — ${member.role}`}
                   fill
+                  quality={100}
                   sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
                   className={`object-cover ${member.imagePosition ?? "object-top"} transition-all duration-700 ease-luxury group-hover:scale-105 md:grayscale md:group-hover:grayscale-0`}
                 />
