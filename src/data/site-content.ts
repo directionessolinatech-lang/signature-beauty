@@ -70,11 +70,17 @@ export const BRAND_STORY = {
     },
   ],
   stats: [
-    { value: 1200, suffix: "+", label: "Clients satisfaits" },
-    { value: 6, suffix: " ans", label: "D'expérience" },
-    { value: 4800, suffix: "+", label: "Prestations soignées" },
+    { value: 100, suffix: "", label: "Clients satisfaits" },
+    { value: 1, suffix: " an", label: "D'expérience" },
+    { prefix: "+ ", value: 100, suffix: "", label: "Prestations soignées" },
     { value: 4.9, suffix: "/5", label: "Note moyenne", decimals: 1 },
-  ],
+  ] as {
+    value: number;
+    prefix?: string;
+    suffix: string;
+    label: string;
+    decimals?: number;
+  }[],
 };
 
 export const NAV_LINKS = [

@@ -11,11 +11,13 @@ gsap.registerPlugin(ScrollTrigger);
 
 function AnimatedCounter({
   value,
+  prefix = "",
   suffix,
   decimals = 0,
   start,
 }: {
   value: number;
+  prefix?: string;
   suffix: string;
   decimals?: number;
   start: boolean;
@@ -46,6 +48,7 @@ function AnimatedCounter({
 
   return (
     <span className="font-serif text-3xl font-light text-gold-light sm:text-4xl">
+      {prefix}
       {start ? formatted : decimals > 0 ? value.toFixed(decimals) : value.toLocaleString("fr-FR")}
       {suffix}
     </span>
@@ -216,6 +219,7 @@ export function AboutSection() {
                 <div key={stat.label}>
                   <AnimatedCounter
                     value={stat.value}
+                    prefix={stat.prefix}
                     suffix={stat.suffix}
                     decimals={stat.decimals}
                     start={countersStarted}
